@@ -34,7 +34,7 @@ imshow('Demo', image)
 ```
 
 ## Author
-Created by Sanghyun Jo (shjo-april). For any inquiries, please contact me at shjo.april@gmail.com.
+Created by Sanghyun Jo (shjo-april). For any inquiries, please contact me at sanghyun.jo@snu.ac.kr.
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for more details.
